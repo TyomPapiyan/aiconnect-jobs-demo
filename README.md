@@ -1,5 +1,7 @@
 # Junior Jobs Assistant · AI Connect demo
 
+[![CI](https://github.com/TyomPapiyan/aiconnect-jobs-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/TyomPapiyan/aiconnect-jobs-demo/actions/workflows/ci.yml)
+
 A small page that answers questions about internships and junior roles with the visitor's **own** AI account through [AI Connect](https://github.com/tensorpass/aiconnect). The model streams its answer and calls one tool, `search_jobs`, that searches the site's job catalog.
 
 What it shows:
